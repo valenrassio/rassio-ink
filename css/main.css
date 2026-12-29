@@ -83,7 +83,8 @@ h1, h2, h3, p { margin: 0; }
   border-bottom: 1px solid var(--linea-clara); padding-bottom: 14px;
 }
 .hero-nav a { color: var(--crema); text-decoration: none; padding: 12px 0; }
-.hero h1 { margin-top: auto; font-size: clamp(88px, 11vw, 176px); line-height: .82; letter-spacing: -2px; text-transform: uppercase; }
+.hero h1 { margin-top: auto; line-height: 0; }
+.hero h1 img { width: clamp(220px, 30vw, 440px); height: auto; }
 .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; }
 .hero-meta { display: flex; justify-content: space-between; gap: 16px; color: var(--suave); }
 .hero-barra { height: 3px; background: linear-gradient(to right, var(--acento) 38%, rgb(236 230 214 / .15) 38%); }
