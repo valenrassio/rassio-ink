@@ -2,6 +2,25 @@
 
 const TRABAJOS = [
   {
+    id: 'p10', rubro: 'Piscinas', titulo: 'Piscina y deck de madera',
+    resumen: 'Piscina, borde y deck renovados en un solo trabajo.',
+    descripcion: 'No fue solo la piscina: también se arregló el deck de madera que la rodea. La piscina tenía el agua verde y el borde gris y gastado; el deck, tablas sueltas, rotas y faltantes. Se renovó la piscina completa, se pintó el borde en blanco, se repusieron las tablas del deck y se le dio una terminación nueva a la madera.',
+    tareas: ['Vaciado y limpieza de la piscina', 'Pintura completa de la piscina', 'Pintura del borde', 'Reparación del deck y reposición de tablas', 'Terminación de la madera del deck'],
+    material: 'Piscina de material y deck de madera', zona: 'La Plata, Provincia de Buenos Aires', duracion: '5 días',
+    portada: 'pdeck-despues-pileta.webp',
+    vistas: [
+      { label: 'Piscina', alt: 'vista de la piscina', antes: 'pdeck-antes-pileta.webp', despues: 'pdeck-despues-pileta.webp' },
+      { label: 'Deck', alt: 'vista del deck', antes: 'pdeck-antes-deck.webp', despues: 'pdeck-despues-deck.webp' }
+    ],
+    galeria: [
+      { label: 'Antes · piscina', src: 'pdeck-antes-pileta.webp' },
+      { label: 'Antes · deck', src: 'pdeck-antes-deck.webp' },
+      { label: 'Después · deck', src: 'pdeck-despues-deck.webp' },
+      { label: 'Después · piscina', src: 'pdeck-despues-pileta.webp' },
+      { label: 'Después · desde el deck', src: 'pdeck-despues-noche.webp' }
+    ]
+  },
+  {
     id: 'p1', rubro: 'Piscinas', titulo: 'Renovación de piscina',
     resumen: 'De agua verde a lista para la temporada.',
     descripcion: 'La piscina llevaba tiempo sin mantenimiento: agua verde, revestimiento manchado y gastado. Se vació, se limpió a fondo y se renovó la pintura completa, escalones incluidos.',
@@ -42,9 +61,9 @@ const TRABAJOS = [
   {
     id: 'p3', rubro: 'Piscinas', titulo: 'Piscina en las sierras',
     resumen: 'Del abandono a un celeste nuevo.',
-    descripcion: 'Piscina de material que llevaba tiempo sin uso: agua estancada, algas, manchas y la pintura vieja descascarada. Se vació, se limpió a fondo y se pintó completa en celeste, escalones incluidos.',
+    descripcion: 'Piscina de fibra de vidrio que llevaba tiempo sin uso: agua estancada, algas, manchas y la pintura vieja descascarada. Se vació, se limpió a fondo y se pintó completa en celeste, escalones incluidos.',
     tareas: ['Vaciado y limpieza a fondo', 'Eliminación de algas y manchas', 'Preparación de superficies', 'Pintura completa en celeste, escalones incluidos'],
-    material: 'Mampostería (piscina de material)', zona: 'Los Molles, San Luis', duracion: '3 días',
+    material: 'Fibra de vidrio', zona: 'Los Molles, San Luis', duracion: '3 días',
     portada: 'sierra-despues.webp',
     vistas: [
       { label: 'Sin agua', alt: 'sin agua', antes: 'sierra-antes-seca.webp', despues: 'sierra-despues.webp' },
@@ -173,4 +192,4 @@ const TRABAJOS = [
 ];
 
 /* Orden del slideshow de la portada (el primero también está escrito en index.html). */
-const HERO = ['p1', 'p4', 'p9', 'p3', 'p8', 'p5', 'p2', 'p7', 'p6'];
+const HERO = ['p10', 'p1', 'p4', 'p9', 'p3', 'p8', 'p5', 'p2', 'p7', 'p6'];
