@@ -3,9 +3,9 @@
 const TRABAJOS = [
   {
     id: 'p10', rubro: 'Piscinas', titulo: 'Piscina y deck de madera',
-    resumen: 'Piscina, borde y deck renovados en un solo trabajo.',
-    descripcion: 'No fue solo la piscina: también se arregló el deck de madera que la rodea. La piscina tenía el agua verde y el borde gris y gastado; el deck, tablas sueltas, rotas y faltantes. Se renovó la piscina completa, se pintó el borde en blanco, se repusieron las tablas del deck y se le dio una terminación nueva a la madera.',
-    tareas: ['Vaciado y limpieza de la piscina', 'Pintura completa de la piscina', 'Pintura del borde', 'Reparación del deck y reposición de tablas', 'Terminación de la madera del deck'],
+    resumen: 'Piscina, lajas y deck renovados en un solo trabajo.',
+    descripcion: 'No fue solo la piscina: también se arregló el deck de madera que la rodea. La piscina tenía el agua verde y las lajas del borde grises y gastadas; el deck, tablas sueltas, rotas y faltantes. Se renovó la piscina completa, se pintaron las lajas con pintura atérmica, se repusieron las tablas del deck y se le dio una terminación nueva a la madera.',
+    tareas: ['Vaciado y limpieza de la piscina', 'Pintura completa de la piscina', 'Lajas pintadas con pintura atérmica', 'Reparación del deck y reposición de tablas', 'Terminación de la madera del deck'],
     material: 'Piscina de material y deck de madera', zona: 'La Plata, Provincia de Buenos Aires', duracion: '5 días',
     portada: 'pdeck-despues-pileta.webp',
     vistas: [
